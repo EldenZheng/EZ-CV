@@ -1,0 +1,170 @@
+% Compile with XeLaTeX. This file is self-contained.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=17mm,right=17mm,top=18mm,bottom=17mm,includefoot,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\setmainfont[BoldFont=lmsans10-bold.otf,ItalicFont=lmsans10-oblique.otf,BoldItalicFont=lmsans10-boldoblique.otf]{lmsans10-regular.otf}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[unicode,hidelinks]{hyperref}
+\definecolor{sectionink}{HTML}{173B52}
+\definecolor{ruleink}{HTML}{C4CDD3}
+\definecolor{ink}{HTML}{172028}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\raggedright
+\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=3.1pt,topsep=3.5pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\sectionheading}[1]{%
+  \par\addvspace{13pt}%
+  {\color{sectionink}\large\bfseries #1}\par\nobreak
+  \vspace{2pt}%
+  {\color{ruleink}\hrule height .5pt}%
+  \nobreak\vspace{5pt}%
+}
+\newcommand{\subheading}[1]{%
+  \par\addvspace{7pt}%
+  {\bfseries #1}\par\nobreak
+}
+\newcommand{\datedline}[2]{%
+  \noindent\textbf{#1}\hfill\mbox{\small #2}\par\nobreak
+}
+\newcommand{\entrynote}[1]{{\small #1}\par\nobreak}
+\newcommand{\contactseparator}{\hspace{.7em}{\color{sectionink}\textbar}\hspace{.7em}}
+\newcommand{\linked}[2]{\href{#1}{\textcolor{sectionink}{#2}}}
+
+\newcommand{\careerheader}{%
+  {\fontsize{29}{31}\selectfont\bfseries Elden Zheng}\par
+  \vspace{2pt}%
+  {\large Software Engineer}\par
+  \vspace{4pt}%
+  {\small
+    \linked{mailto:elden.zheng@gmail.com}{elden.zheng@gmail.com}%
+    \contactseparator\linked{https://wa.me/6289620112002}{+62 896 2011 2002 (WhatsApp)}%
+    \par\vspace{2pt}%
+    \linked{https://github.com/EldenZheng}{github.com/EldenZheng}%
+    \contactseparator
+    \linked{https://www.linkedin.com/in/elden-zheng-87b3ab237/}{linkedin.com/in/elden-zheng-87b3ab237}%
+    \par
+  }%
+}
+\newcommand{\wavelet}{%
+  \datedline{Software Engineer \textbar\ Wavelet Solutions Sdn Bhd}{Feb 2024 -- Present}%
+  \entrynote{Full-time, remote}%
+}
+\newcommand{\berca}{%
+  \datedline{Software Engineer Intern \textbar\ PT Berca Hardayaperkasa}{Aug 2022 -- Nov 2022}%
+  \entrynote{Remote}%
+}
+\newcommand{\education}{%
+  \datedline{BSc (Hons) Software Engineering}{2020 -- 2023}%
+  Asia Pacific University of Technology \& Innovation and De Montfort University\par
+  \entrynote{Dual-degree programme \textbar\ APU CGPA: 3.41}%
+}
+
+\hypersetup{pdftitle={Elden Zheng - Curriculum Vitae},pdfauthor={Elden Zheng}}
+\pagestyle{plain}
+\begin{document}
+\color{ink}
+\careerheader
+\vspace{7pt}
+Software engineer working on ERP web applications, shared Angular libraries, and Java services for retail and business operations. Builds desktop, mobile web, and hardware-integrated tools as side projects.
+
+\sectionheading{Professional Experience}
+\wavelet
+
+\subheading{Senwave retail ERP}
+\begin{itemize}
+  \item Diagnosed JVM heap exhaustion by tracing unbounded customer lookups and heavy delivery-order queries. Capped searches at 50 results, prevented overlapping requests, and added Jasmine regression tests.
+  \item Updated payment voucher search to eliminate unbounded entity, company, and branch lookups while preserving the search model used by other screens.
+  \item Implemented tenant-configurable menus, fields, and defaults for supplier maintenance, purchase orders, goods receipt notes, and inventory screens.
+  \item Built an Angular custom-field placement editor and dynamic form renderer. Added TypeScript API bindings for field definitions, options, targets, and placement.
+\end{itemize}
+
+\subheading{BigLedger ERP platform and shared libraries}
+\begin{itemize}
+  \item Built and maintained reusable Angular components for document workflows, role permissions, settings, and data grids using TypeScript, NgRx, RxJS, and AG Grid.
+  \item Extended internationalization across ERP applets and shared components, including runtime language changes, custom resource bundles, and recurrence controls across six locales.
+  \item Upgraded a shared UI library to Angular 15, Angular Material MDC, and Ivy partial compilation. Set up GitHub Actions publishing to GitHub Packages and supported separate legacy and Ivy release lines.
+\end{itemize}
+
+\subheading{Java and database development}
+\begin{itemize}
+  \item Implemented Spring REST endpoints for sales-lead labels, with controller tests, a TypeScript client binding, and a Liquibase schema migration.
+  \item Extended keyword search in Java services and SQL queries for purchasing documents and employee records. Added audit logging for finance document adjustments.
+\end{itemize}
+
+\vspace{6pt}
+\berca
+\begin{itemize}
+  \item Supported front-end development and debugging.
+\end{itemize}
+
+\sectionheading{Technical Skills}
+\textbf{Languages} \enspace TypeScript, JavaScript, Java, Go, Rust, Python, VB.NET, SQL, PHP, C\#\par
+\vspace{2pt}
+\textbf{UI development} \enspace Angular, NgRx, RxJS, Angular Material, AG Grid, React, SvelteKit, WPF, WebView2\par
+\vspace{2pt}
+\textbf{Back end and data} \enspace Spring, REST APIs, PostgreSQL, Supabase, Node.js, Express, MongoDB, MySQL\par
+\vspace{2pt}
+\textbf{Tooling and testing} \enspace Liquibase, Git, GitHub CLI, GitHub Actions, GitHub Packages, Jasmine\par
+
+\newpage
+{\Large\bfseries Elden Zheng}\par
+\vspace{2pt}
+{\small Curriculum Vitae}\par
+
+\sectionheading{Selected Projects}
+\datedline{\linked{https://github.com/EldenZheng/EZ-Worklog-BLG}{EZ Worklog} \textbar\ Personal project}{2026}
+\entrynote{Go, Fyne, GitHub CLI, GitHub Projects}
+\begin{itemize}
+  \item Built and released a desktop app for Windows and macOS that discovers unlogged commits, saves local drafts, and creates worklog sub-issues linked to GitHub issues.
+  \item Implemented a drag-and-drop Kanban board and sprint calendar, with project dashboards for workload, milestones, and progress.
+  \item Added worklog reporting and CSV exports. Preserved access to historical worklogs during the migration from project-board entries to sub-issues.
+\end{itemize}
+
+\vspace{5pt}
+\datedline{EZ Karaoke Hub \textbar\ Multi-room karaoke system}{2026}
+\entrynote{Rust, WebView2, Go, JavaScript}
+\begin{itemize}
+  \item Evolved a Go dual-screen prototype with live queue updates into a Rust host and Windows room clients with independent song queues, session timers, and separate audience displays.
+  \item Added local video and YouTube playback, persistent room state, and x86 and x64 Windows builds.
+\end{itemize}
+
+\vspace{5pt}
+\datedline{EZ Steam Launcher \textbar\ NFC game launcher}{2026}
+\entrynote{Python, USB HID, NFC}
+\begin{itemize}
+  \item Built a Windows tray app that maps NFC tags to Steam games and local executables. Added scan debouncing and CSV export of installed Steam games.
+\end{itemize}
+
+\vspace{5pt}
+\datedline{EZ Fuel Management \textbar\ Fuel and fleet operations}{2025 -- 2026}
+\entrynote{VB.NET, WPF, SvelteKit, TypeScript, Supabase}
+\begin{itemize}
+  \item Built a Windows desktop app and a mobile progressive web app for fuel records and delivery orders, backed by Supabase Edge Functions.
+  \item Added OCR-assisted delivery-order entry, finance dashboards, and Excel import/export. Packaged the desktop app with ClickOnce.
+\end{itemize}
+
+\vspace{5pt}
+\datedline{Employee Management System \textbar\ Final-year project}{2023}
+\entrynote{PHP, MySQL, WampServer, MongoDB, Express, React, Node.js}
+\begin{itemize}
+  \item Built a \linked{https://github.com/EldenZheng/EZ-MANAGEMENT}{PHP/MySQL implementation} with separate views for employees, supervisors, and HR, covering shifts, attendance, leave approvals, and employee records.
+  \item Built a \linked{https://github.com/EldenZheng/EZ-MANAGEMENT-MERN}{MERN implementation} with sign-in, employee information editing, profile-image uploads, and input validation.
+\end{itemize}
+
+\vspace{5pt}
+\datedline{\linked{https://github.com/richardsnj1/DDAC}{Cloud Application Development} \textbar\ Team coursework}{2023}
+\entrynote{C\#, ASP.NET MVC, AWS Lambda, Amazon SNS}
+\begin{itemize}
+  \item Contributed role-based access, enrolment, and health-record workflows to a team web application.
+  \item Integrated messaging workflows with AWS Lambda and Amazon SNS.
+\end{itemize}
+
+\sectionheading{Education}
+\education
+
+\sectionheading{Leadership}
+\textbf{Head of Multimedia Department \textbar\ High School Student Council}\par
+\end{document}

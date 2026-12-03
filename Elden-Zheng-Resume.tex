@@ -1,0 +1,109 @@
+% Compile with XeLaTeX. This file is self-contained.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=17mm,right=17mm,top=18mm,bottom=17mm,includefoot,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\setmainfont[BoldFont=lmsans10-bold.otf,ItalicFont=lmsans10-oblique.otf,BoldItalicFont=lmsans10-boldoblique.otf]{lmsans10-regular.otf}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[unicode,hidelinks]{hyperref}
+\definecolor{sectionink}{HTML}{173B52}
+\definecolor{ruleink}{HTML}{C4CDD3}
+\definecolor{ink}{HTML}{172028}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\raggedright
+\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=3.1pt,topsep=3.5pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\sectionheading}[1]{%
+  \par\addvspace{13pt}%
+  {\color{sectionink}\large\bfseries #1}\par\nobreak
+  \vspace{2pt}%
+  {\color{ruleink}\hrule height .5pt}%
+  \nobreak\vspace{5pt}%
+}
+\newcommand{\subheading}[1]{%
+  \par\addvspace{7pt}%
+  {\bfseries #1}\par\nobreak
+}
+\newcommand{\datedline}[2]{%
+  \noindent\textbf{#1}\hfill\mbox{\small #2}\par\nobreak
+}
+\newcommand{\entrynote}[1]{{\small #1}\par\nobreak}
+\newcommand{\contactseparator}{\hspace{.7em}{\color{sectionink}\textbar}\hspace{.7em}}
+\newcommand{\linked}[2]{\href{#1}{\textcolor{sectionink}{#2}}}
+
+\newcommand{\careerheader}{%
+  {\fontsize{29}{31}\selectfont\bfseries Elden Zheng}\par
+  \vspace{2pt}%
+  {\large Software Engineer}\par
+  \vspace{4pt}%
+  {\small
+    \linked{mailto:elden.zheng@gmail.com}{elden.zheng@gmail.com}%
+    \contactseparator\linked{https://wa.me/6289620112002}{+62 896 2011 2002 (WhatsApp)}%
+    \par\vspace{2pt}%
+    \linked{https://github.com/EldenZheng}{github.com/EldenZheng}%
+    \contactseparator
+    \linked{https://www.linkedin.com/in/elden-zheng-87b3ab237/}{linkedin.com/in/elden-zheng-87b3ab237}%
+    \par
+  }%
+}
+\newcommand{\wavelet}{%
+  \datedline{Software Engineer \textbar\ Wavelet Solutions Sdn Bhd}{Feb 2024 -- Present}%
+  \entrynote{Full-time, remote}%
+}
+\newcommand{\berca}{%
+  \datedline{Software Engineer Intern \textbar\ PT Berca Hardayaperkasa}{Aug 2022 -- Nov 2022}%
+  \entrynote{Remote}%
+}
+\newcommand{\education}{%
+  \datedline{BSc (Hons) Software Engineering}{2020 -- 2023}%
+  Asia Pacific University of Technology \& Innovation and De Montfort University\par
+  \entrynote{Dual-degree programme \textbar\ APU CGPA: 3.41}%
+}
+
+\hypersetup{pdftitle={Elden Zheng - Software Engineer Resume},pdfauthor={Elden Zheng}}
+\pagestyle{empty}
+\begin{document}
+\color{ink}
+\careerheader
+
+\sectionheading{Experience}
+\wavelet
+\begin{itemize}
+  \item Built Angular and TypeScript ERP features for BigLedger and Senwave across supplier, purchasing, inventory, sales, and finance workflows.
+  \item Traced JVM heap exhaustion to unbounded lookups and heavy listing queries. Added request limits, pagination safeguards, and Jasmine regression tests to Senwave delivery-order screens.
+  \item Built reusable field configuration and dynamic forms in Angular, with TypeScript API bindings for custom fields and configurable placement across ERP screens.
+  \item Extended Java and Spring REST services with search filters and audit logging, and added PostgreSQL schema changes through Liquibase.
+  \item Upgraded a shared UI library to Angular 15 and Ivy. Automated publishing to GitHub Packages with GitHub Actions and maintained a legacy release line.
+  \item Extended internationalization across ERP screens and shared UI components, including recurrence controls in six locales.
+\end{itemize}
+\vspace{3pt}
+\berca
+\begin{itemize}
+  \item Contributed to front-end development and debugging.
+\end{itemize}
+
+\sectionheading{Projects}
+\textbf{\linked{https://github.com/EldenZheng/EZ-Worklog-BLG}{EZ Worklog}} \enspace Built a Go/Fyne app for Windows and macOS that links commits to GitHub Projects worklogs and supports sprint planning and reporting.\par
+\addvspace{3pt}
+\textbf{EZ Karaoke Hub} \enspace Built a Rust/WebView2 host and Windows room clients with separate song queues, session timers, and audience displays for local and YouTube playback.\par
+\addvspace{3pt}
+\textbf{EZ Steam Launcher} \enspace Built a Python tray app that launches Steam and local games from NFC tags via a USB reader, with scan debouncing and CSV export.\par
+\addvspace{3pt}
+\textbf{EZ Fuel Management} \enspace Built a VB.NET/WPF desktop app and a SvelteKit mobile PWA backed by Supabase for fuel logs, delivery orders, and Excel import/export.\par
+\addvspace{3pt}
+\textbf{Employee Management System} \enspace Built \linked{https://github.com/EldenZheng/EZ-MANAGEMENT}{PHP/MySQL} and \linked{https://github.com/EldenZheng/EZ-MANAGEMENT-MERN}{MERN} versions of a final-year project for attendance, leave approvals, and employee profiles.\par
+
+\sectionheading{Technical Skills}
+\textbf{Languages} \enspace TypeScript, JavaScript, Java, Go, Rust, Python, VB.NET, SQL, PHP\par
+\vspace{2pt}
+\textbf{UI development} \enspace Angular, NgRx, RxJS, Angular Material, AG Grid, React, SvelteKit, WPF, WebView2\par
+\vspace{2pt}
+\textbf{Back end and data} \enspace Spring, REST APIs, PostgreSQL, Supabase, Liquibase, Node.js, Express, MongoDB\par
+\vspace{2pt}
+\textbf{Tooling and testing} \enspace Git, GitHub Actions, GitHub Packages, Jasmine\par
+
+\sectionheading{Education}
+\education
+\end{document}
