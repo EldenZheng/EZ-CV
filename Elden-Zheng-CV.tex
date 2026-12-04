@@ -50,7 +50,7 @@
 }
 \newcommand{\wavelet}{%
   \datedline{Software Engineer \textbar\ Wavelet Solutions Sdn Bhd}{Feb 2024 -- Present}%
-  \entrynote{Full-time, remote}%
+  \entrynote{Remote}%
 }
 \newcommand{\berca}{%
   \datedline{Software Engineer Intern \textbar\ PT Berca Hardayaperkasa}{Aug 2022 -- Nov 2022}%
@@ -75,8 +75,10 @@ Software engineer building ERP web applications, shared Angular libraries, and J
 
 \subheading{BigLedger ERP platform and shared libraries}
 \begin{itemize}
-  \item Built reusable Angular components for document workflows, role permissions, settings, and data grids using TypeScript, NgRx, RxJS, and AG Grid.
-  \item Implemented query-template execution in Dynamic Reports and added customer-ID search to Sales Invoice, deploying the search change to staging and production.
+  \item Delivered Vertical UI updates with signed UAT for six sales and logistics applets. Extended the layout to Purchase GRN Stock In and fixed nested-screen navigation.
+  \item Enhanced settings across five ERP applets and added language preferences to Organization and Customer Maintenance using backend-configured language options.
+  \item Added document drill-down to Sales Report and deployed it to staging. Integrated shared AG Grid controls into Cashbook listings and fixed pagination and column sizing.
+  \item Shipped customer ID search for Sales Invoice. Fixed Purchase Order save and finalization errors and corrected date handling in financial reports.
   \item Built a resumable migration runner, upgraded Supplier and AP Automation to Angular 21, and surveyed 228 applet repositories to plan a phased rollout.
   \item Audited AG Grid usage across 87 applets, evaluated replacement options, and broke down the proposed shared-grid migration into six milestones and 50 issues.
   \item Migrated a shared UI library to Angular 15, Angular Material MDC, and Ivy. Automated publishing to GitHub Packages, with separate legacy and Ivy release lines.
@@ -85,7 +87,7 @@ Software engineer building ERP web applications, shared Angular libraries, and J
 \subheading{BigLedger code review and production support}
 \begin{itemize}
   \item Reviewed 130+ ERP pull requests. Reproduced Purchase Return errors in batch selection, quantities, and discounts, then verified the fixes before merge.
-  \item Maintained the Angular translation guide and walked a teammate through the implementation. Reviewed locale parity, typed translation keys, and tenant overrides, and extended recurrence controls to six locales.
+  \item Localized warehouse, sales, and inventory applets with live language updates. Maintained the Angular translation guide and extended recurrence controls to six locales.
   \item Traced live ERP issues through Angular, Java, and SQL. Recovered a failed purchase-invoice import after identifying a concurrency issue and restored missing receipts to cashier reports.
 \end{itemize}
 
@@ -100,19 +102,17 @@ Software engineer building ERP web applications, shared Angular libraries, and J
 \subheading{Java and database development}
 \begin{itemize}
   \item Implemented Spring REST endpoints for sales-lead labels, with controller tests, a TypeScript client binding, and a Liquibase schema migration.
-  \item Extended keyword search in Java services and SQL queries for purchasing documents and employee records. Added audit logging for finance document adjustments.
-\end{itemize}
-
-\vspace{6pt}
-\berca
-\begin{itemize}
-  \item Supported front-end development and debugging.
+  \item Extended Java and SQL search for purchasing and employee records. Added finance audit logging.
 \end{itemize}
 
 \newpage
 {\Large\bfseries Elden Zheng}\par
 \vspace{2pt}
 {\small Curriculum Vitae}\par
+
+\sectionheading{Earlier Experience}
+\berca
+Supported front-end development and debugging.\par
 
 \sectionheading{Technical Skills}
 \textbf{Languages} \enspace TypeScript, JavaScript, Java, Go, Rust, Python, VB.NET, SQL, PHP, C\#\par
