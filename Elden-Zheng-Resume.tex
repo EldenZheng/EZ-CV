@@ -1,6 +1,6 @@
 % Compile with XeLaTeX. This file is self-contained.
 \documentclass[11pt,a4paper]{article}
-\usepackage[left=17mm,right=17mm,top=18mm,bottom=17mm,includefoot,footskip=11mm]{geometry}
+\usepackage[left=17mm,right=17mm,top=18mm,bottom=18mm]{geometry}
 \usepackage{fontspec}
 \setmainfont[BoldFont=lmsans10-bold.otf,ItalicFont=lmsans10-oblique.otf,BoldItalicFont=lmsans10-boldoblique.otf]{lmsans10-regular.otf}
 \usepackage{xcolor}
@@ -13,10 +13,10 @@
 \setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{1em}
 \raggedright
-\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=3.1pt,topsep=3.5pt,parsep=0pt,partopsep=0pt}
+\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=2.5pt,topsep=3.5pt,parsep=0pt,partopsep=0pt}
 
 \newcommand{\sectionheading}[1]{%
-  \par\addvspace{13pt}%
+  \par\addvspace{11pt}%
   {\color{sectionink}\large\bfseries #1}\par\nobreak
   \vspace{2pt}%
   {\color{ruleink}\hrule height .5pt}%
@@ -71,28 +71,30 @@
 \sectionheading{Experience}
 \wavelet
 \begin{itemize}
-  \item Built Angular and TypeScript ERP features for BigLedger and Senwave across supplier, purchasing, inventory, sales, and finance workflows.
-  \item Traced JVM heap exhaustion to unbounded lookups and heavy listing queries. Added request limits, pagination safeguards, and Jasmine regression tests to Senwave delivery-order screens.
-  \item Built reusable field configuration and dynamic forms in Angular, with TypeScript API bindings for custom fields and configurable placement across ERP screens.
-  \item Extended Java and Spring REST services with search filters and audit logging, and added PostgreSQL schema changes through Liquibase.
-  \item Upgraded a shared UI library to Angular 15 and Ivy. Automated publishing to GitHub Packages with GitHub Actions and maintained a legacy release line.
-  \item Extended internationalization across ERP screens and shared UI components, including recurrence controls in six locales.
+  \item Built Angular ERP features for BigLedger, including reusable permissions controls, configurable forms, report query templates, and customer-ID invoice search.
+  \item Built a resumable Angular migration runner, upgraded Supplier and AP Automation to Angular 21, and surveyed 228 applet repositories for a phased rollout.
+  \item Migrated a shared UI library to Angular 15 and Ivy and automated releases to GitHub Packages.
+  \item Audited AG Grid usage across 87 applets and planned a shared-grid migration in six milestones.
+  \item Reviewed 130+ ERP pull requests, reproduced regressions, verified fixes, and maintained the Angular localization guide.
+  \item Investigated production ERP issues with SQL and Java traces, recovering a failed invoice import and restoring missing receipts to cashier reports.
+  \item Traced Senwave JVM heap exhaustion to unbounded lookups and delivery-order queries. Added request limits, pagination safeguards, and Jasmine regression tests.
+  \item Extended Spring REST APIs with search and audit logging, and added PostgreSQL schema changes through Liquibase.
 \end{itemize}
 \vspace{3pt}
 \berca
-\begin{itemize}
-  \item Contributed to front-end development and debugging.
-\end{itemize}
+Contributed to front-end development and debugging.\par
 
 \sectionheading{Projects}
 \textbf{\linked{https://github.com/EldenZheng/EZ-Worklog-BLG}{EZ Worklog}} \enspace Built a Go/Fyne app for Windows and macOS that links commits to GitHub Projects worklogs and supports sprint planning and reporting.\par
-\addvspace{3pt}
-\textbf{EZ Karaoke Hub} \enspace Built a Rust/WebView2 host and Windows room clients with separate song queues, session timers, and audience displays for local and YouTube playback.\par
-\addvspace{3pt}
-\textbf{EZ Steam Launcher} \enspace Built a Python tray app that launches Steam and local games from NFC tags via a USB reader, with scan debouncing and CSV export.\par
-\addvspace{3pt}
+\addvspace{2pt}
+\textbf{\linked{https://github.com/EldenZheng/EZ-Karaoke}{EZ Karaoke}} \enspace Built a Go app with a live YouTube queue, a separate audience screen, and a Chromium extension that adds songs from YouTube watch pages.\par
+\addvspace{2pt}
+\textbf{\linked{https://github.com/EldenZheng/EZ-Karaoke-Hub}{EZ Karaoke Hub}} \enspace Built a Rust/WebView2 host and Windows room clients with separate queues, session timers, and support for local and YouTube playback.\par
+\addvspace{2pt}
+\textbf{EZ Steam Launcher} \enspace Built a Python tray app that launches Steam and local games from USB NFC reads.\par
+\addvspace{2pt}
 \textbf{EZ Fuel Management} \enspace Built a VB.NET/WPF desktop app and a SvelteKit mobile PWA backed by Supabase for fuel logs, delivery orders, and Excel import/export.\par
-\addvspace{3pt}
+\addvspace{2pt}
 \textbf{Employee Management System} \enspace Built \linked{https://github.com/EldenZheng/EZ-MANAGEMENT}{PHP/MySQL} and \linked{https://github.com/EldenZheng/EZ-MANAGEMENT-MERN}{MERN} versions of a final-year project for attendance, leave approvals, and employee profiles.\par
 
 \sectionheading{Technical Skills}

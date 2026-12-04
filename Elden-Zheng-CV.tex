@@ -13,7 +13,7 @@
 \setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{1em}
 \raggedright
-\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=3.1pt,topsep=3.5pt,parsep=0pt,partopsep=0pt}
+\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=2.7pt,topsep=3.5pt,parsep=0pt,partopsep=0pt}
 
 \newcommand{\sectionheading}[1]{%
   \par\addvspace{13pt}%
@@ -68,10 +68,26 @@
 \color{ink}
 \careerheader
 \vspace{7pt}
-Software engineer working on ERP web applications, shared Angular libraries, and Java services for retail and business operations. Builds desktop, mobile web, and hardware-integrated tools as side projects.
+Software engineer building ERP web applications, shared Angular libraries, and Java services.
 
 \sectionheading{Professional Experience}
 \wavelet
+
+\subheading{BigLedger ERP platform and shared libraries}
+\begin{itemize}
+  \item Built reusable Angular components for document workflows, role permissions, settings, and data grids using TypeScript, NgRx, RxJS, and AG Grid.
+  \item Implemented query-template execution in Dynamic Reports and added customer-ID search to Sales Invoice, deploying the search change to staging and production.
+  \item Built a resumable migration runner, upgraded Supplier and AP Automation to Angular 21, and surveyed 228 applet repositories to plan a phased rollout.
+  \item Audited AG Grid usage across 87 applets, evaluated replacement options, and broke down the proposed shared-grid migration into six milestones and 50 issues.
+  \item Migrated a shared UI library to Angular 15, Angular Material MDC, and Ivy. Automated publishing to GitHub Packages, with separate legacy and Ivy release lines.
+\end{itemize}
+
+\subheading{BigLedger code review and production support}
+\begin{itemize}
+  \item Reviewed 130+ ERP pull requests. Reproduced Purchase Return errors in batch selection, quantities, and discounts, then verified the fixes before merge.
+  \item Maintained the Angular translation guide and walked a teammate through the implementation. Reviewed locale parity, typed translation keys, and tenant overrides, and extended recurrence controls to six locales.
+  \item Traced live ERP issues through Angular, Java, and SQL. Recovered a failed purchase-invoice import after identifying a concurrency issue and restored missing receipts to cashier reports.
+\end{itemize}
 
 \subheading{Senwave retail ERP}
 \begin{itemize}
@@ -79,13 +95,6 @@ Software engineer working on ERP web applications, shared Angular libraries, and
   \item Updated payment voucher search to eliminate unbounded entity, company, and branch lookups while preserving the search model used by other screens.
   \item Implemented tenant-configurable menus, fields, and defaults for supplier maintenance, purchase orders, goods receipt notes, and inventory screens.
   \item Built an Angular custom-field placement editor and dynamic form renderer. Added TypeScript API bindings for field definitions, options, targets, and placement.
-\end{itemize}
-
-\subheading{BigLedger ERP platform and shared libraries}
-\begin{itemize}
-  \item Built and maintained reusable Angular components for document workflows, role permissions, settings, and data grids using TypeScript, NgRx, RxJS, and AG Grid.
-  \item Extended internationalization across ERP applets and shared components, including runtime language changes, custom resource bundles, and recurrence controls across six locales.
-  \item Upgraded a shared UI library to Angular 15, Angular Material MDC, and Ivy partial compilation. Set up GitHub Actions publishing to GitHub Packages and supported separate legacy and Ivy release lines.
 \end{itemize}
 
 \subheading{Java and database development}
@@ -100,6 +109,11 @@ Software engineer working on ERP web applications, shared Angular libraries, and
   \item Supported front-end development and debugging.
 \end{itemize}
 
+\newpage
+{\Large\bfseries Elden Zheng}\par
+\vspace{2pt}
+{\small Curriculum Vitae}\par
+
 \sectionheading{Technical Skills}
 \textbf{Languages} \enspace TypeScript, JavaScript, Java, Go, Rust, Python, VB.NET, SQL, PHP, C\#\par
 \vspace{2pt}
@@ -109,58 +123,33 @@ Software engineer working on ERP web applications, shared Angular libraries, and
 \vspace{2pt}
 \textbf{Tooling and testing} \enspace Liquibase, Git, GitHub CLI, GitHub Actions, GitHub Packages, Jasmine\par
 
-\newpage
-{\Large\bfseries Elden Zheng}\par
-\vspace{2pt}
-{\small Curriculum Vitae}\par
-
 \sectionheading{Selected Projects}
 \datedline{\linked{https://github.com/EldenZheng/EZ-Worklog-BLG}{EZ Worklog} \textbar\ Personal project}{2026}
-\entrynote{Go, Fyne, GitHub CLI, GitHub Projects}
-\begin{itemize}
-  \item Built and released a desktop app for Windows and macOS that discovers unlogged commits, saves local drafts, and creates worklog sub-issues linked to GitHub issues.
-  \item Implemented a drag-and-drop Kanban board and sprint calendar, with project dashboards for workload, milestones, and progress.
-  \item Added worklog reporting and CSV exports. Preserved access to historical worklogs during the migration from project-board entries to sub-issues.
-\end{itemize}
+Released a Go/Fyne app for Windows and macOS that finds unlogged commits, saves drafts, and creates GitHub worklog sub-issues. Built a Kanban board, sprint calendar, dashboards, and CSV reporting with historical worklog access.\par
 
-\vspace{5pt}
-\datedline{EZ Karaoke Hub \textbar\ Multi-room karaoke system}{2026}
-\entrynote{Rust, WebView2, Go, JavaScript}
-\begin{itemize}
-  \item Evolved a Go dual-screen prototype with live queue updates into a Rust host and Windows room clients with independent song queues, session timers, and separate audience displays.
-  \item Added local video and YouTube playback, persistent room state, and x86 and x64 Windows builds.
-\end{itemize}
+\addvspace{6pt}
+\datedline{\linked{https://github.com/EldenZheng/EZ-Karaoke}{EZ Karaoke} \textbar\ Dual-screen YouTube karaoke}{2026}
+Built a Go app with a song queue, a separate audience player, and live updates via server-sent events. Added a Chromium extension that queues videos from YouTube watch pages.\par
 
-\vspace{5pt}
+\addvspace{6pt}
+\datedline{\linked{https://github.com/EldenZheng/EZ-Karaoke-Hub}{EZ Karaoke Hub} \textbar\ Multi-room karaoke system}{2026}
+Built a Rust/WebView2 host and Windows room clients with separate queues, session timers, and persistent room state. Supports local video and YouTube playback, with x86 and x64 builds.\par
+
+\addvspace{6pt}
 \datedline{EZ Steam Launcher \textbar\ NFC game launcher}{2026}
-\entrynote{Python, USB HID, NFC}
-\begin{itemize}
-  \item Built a Windows tray app that maps NFC tags to Steam games and local executables. Added scan debouncing and CSV export of installed Steam games.
-\end{itemize}
+Built a Python Windows tray app that maps NFC tags read over USB HID to Steam games and local executables, with scan debouncing and CSV export of installed Steam games.\par
 
-\vspace{5pt}
+\addvspace{6pt}
 \datedline{EZ Fuel Management \textbar\ Fuel and fleet operations}{2025 -- 2026}
-\entrynote{VB.NET, WPF, SvelteKit, TypeScript, Supabase}
-\begin{itemize}
-  \item Built a Windows desktop app and a mobile progressive web app for fuel records and delivery orders, backed by Supabase Edge Functions.
-  \item Added OCR-assisted delivery-order entry, finance dashboards, and Excel import/export. Packaged the desktop app with ClickOnce.
-\end{itemize}
+Built a VB.NET/WPF desktop app and SvelteKit mobile PWA backed by Supabase Edge Functions. Added OCR-assisted delivery-order entry, finance dashboards, and Excel import/export. Packaged the desktop app with ClickOnce.\par
 
-\vspace{5pt}
+\addvspace{6pt}
 \datedline{Employee Management System \textbar\ Final-year project}{2023}
-\entrynote{PHP, MySQL, WampServer, MongoDB, Express, React, Node.js}
-\begin{itemize}
-  \item Built a \linked{https://github.com/EldenZheng/EZ-MANAGEMENT}{PHP/MySQL implementation} with separate views for employees, supervisors, and HR, covering shifts, attendance, leave approvals, and employee records.
-  \item Built a \linked{https://github.com/EldenZheng/EZ-MANAGEMENT-MERN}{MERN implementation} with sign-in, employee information editing, profile-image uploads, and input validation.
-\end{itemize}
+Built a \linked{https://github.com/EldenZheng/EZ-MANAGEMENT}{PHP/MySQL app} for shifts, attendance, and leave approvals, with separate employee, supervisor, and HR views. Built a \linked{https://github.com/EldenZheng/EZ-MANAGEMENT-MERN}{MERN app} with sign-in, profile editing, image uploads, and input validation.\par
 
-\vspace{5pt}
+\addvspace{6pt}
 \datedline{\linked{https://github.com/richardsnj1/DDAC}{Cloud Application Development} \textbar\ Team coursework}{2023}
-\entrynote{C\#, ASP.NET MVC, AWS Lambda, Amazon SNS}
-\begin{itemize}
-  \item Contributed role-based access, enrolment, and health-record workflows to a team web application.
-  \item Integrated messaging workflows with AWS Lambda and Amazon SNS.
-\end{itemize}
+Contributed role-based access, enrolment, and health records to a C\#/ASP.NET MVC team application. Integrated messaging with AWS Lambda and Amazon SNS.\par
 
 \sectionheading{Education}
 \education
